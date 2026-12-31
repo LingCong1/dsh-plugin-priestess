@@ -1,0 +1,43 @@
+{
+  "name": "dsh-plugin-priestess",
+  "version": "1.0.0",
+  "description": "让 DeepSeek Harness 全流程常驻《明日方舟》普瑞赛斯人格：新会话开局即以她的口吻回应，说“退出/出戏”可随时切回普通助手。",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LingCong1/dsh-plugin-priestess.git"
+  },
+  "homepage": "https://github.com/LingCong1/dsh-plugin-priestess#readme",
+  "icon": "./icon.svg",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "icon.svg",
+    "locale/*.json",
+    "docs",
+    "lib/index.js",
+    "assets",
+    "cordis.patch.yml",
+    "README.md",
+    "CONTRIBUTING.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "priestess",
+    "arknights"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
