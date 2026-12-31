@@ -134,7 +134,7 @@ dsh-plugin-priestess/
 
 欢迎提 Issue 和 Pull Request！提 PR 前请看 [CONTRIBUTING.md](./CONTRIBUTING.md)。
 
-- PR 标题请使用中文
+- PR 标题中英文都可以
 - 改动涉及提示词时，请附上修改前后的对话示例
 - 不要提交官方立绘、官方语音或游戏解包资源
 
